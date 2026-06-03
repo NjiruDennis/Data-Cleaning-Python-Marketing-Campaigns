@@ -13,6 +13,7 @@
 ## Project Overview
 
 This project demonstrates a comprehensive data cleaning pipeline applied to a messy marketing campaign dataset using Python. The goal is to transform raw, inconsistent, and error-prone data into a clean, analysis-ready dataset by systematically identifying and resolving data quality issues including duplicates, inconsistent formats, logical errors, outliers, and mixed data types.
+Dataset sourced from Kaggle: [https://www.kaggle.com/datasets/fatihilhan/global-superstore-dataset]
 
 ## Data Source
 
